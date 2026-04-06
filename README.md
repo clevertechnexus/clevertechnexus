@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@clevertech977" target="_blank">
+  <a href="https://www.youtube.com/@CleverTech-nexus" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-Clever%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="https://t.me/clevertech97" target="_blank">
@@ -22,7 +22,7 @@
 
 ### 🚀 About Me
 
-- 👨‍💻 **Clever Tech (clevertech977)** — Creator & Owner of [Clever Tech YouTube](https://www.youtube.com/@clevertech977)
+- 👨‍💻 **Clever Tech (clevertech977)** — Creator & Owner of [Clever Tech YouTube](https://www.youtube.com/@CleverTech-nexus)
 - 🤖 Developer of **Black Hat MD** — Multi-Device WhatsApp MD
 - 🔐 Tech Enthusiast — Passionate about **Cybersecurity**, **App Development**, and **Automation**
 - 📹 Content Creator — Sharing **Tutorials, Tools & Tech Hacks** on YouTube
@@ -138,7 +138,7 @@ clevertechnexus&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=6" alt=
 ### 🌍 Let's Connect
 
 <p align="center">
-  <a href="https://www.youtube.com/@clevertech977" target="_blank">
+  <a href="https://www.youtube.com/@CleverTech-nexus" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-CleverTech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="https://t.me/clevertech977" target="_blank">
